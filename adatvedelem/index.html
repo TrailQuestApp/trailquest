@@ -59,7 +59,7 @@ footer .top{display:inline-block;margin-top:10px;text-decoration:none}
 <a class="brand" href="../" style="text-decoration:none;color:inherit">⛰ TRAILQUEST</a>
 <h1>Adatvédelmi tájékoztató</h1>
 <p class="lead">Röviden és érthetően arról, milyen adatokat használ a TrailQuest, mire, és hogyan rendelkezhetsz felettük.</p>
-<div class="meta"><span class="chip">Hatályos: 2026. november 26-tól</span><span class="chip">GDPR szerint</span><span class="chip">Kapcsolat: trailquestsupport@gmail.com</span></div>
+<div class="meta"><span class="chip">Hatályos: 2026. december 2-től</span><span class="chip">GDPR szerint</span><span class="chip">Kapcsolat: trailquestsupport@gmail.com</span></div>
 </div>
 </header>
 <div class="wrap">
@@ -110,7 +110,7 @@ footer .top{display:inline-block;margin-top:10px;text-decoration:none}
 <p>A személyes adataidat nem adjuk el, és nem adjuk át hirdetőknek. A működéshez az alábbi szolgáltatókat használjuk:</p>
 <div class="table-wrap"><table>
 <tr><th>Szolgáltató</th><th>Mire használjuk</th><th>Milyen adat jut el hozzá</th></tr>
-<tr><td>Supabase Inc. (adatfeldolgozó)</td><td>fiók, adatbázis, fájltárolás, szerverfüggvények</td><td>a 2. pontban felsorolt fiók-, profil-, túra-, küldetés- és vásárlási adatok</td></tr>
+<tr><td>Supabase Inc. (adatfeldolgozó), szerverek az EU-ban (Írország)</td><td>fiók, adatbázis, fájltárolás, szerverfüggvények</td><td>a 2. pontban felsorolt fiók-, profil-, túra-, küldetés- és vásárlási adatok</td></tr>
 <tr><td>Google (Google Play)</td><td>alkalmazás terjesztése, fizetés, vásárlás ellenőrzése</td><td>vásárlási token, termék azonosító</td></tr>
 <tr><td>MapTiler, OpenStreetMap</td><td>térképcsempék</td><td>a megjelenített térképterület, IP-cím</td></tr>
 <tr><td>Overpass API (OpenStreetMap adatok)</td><td>túrák, csillagtúrák és közeli helyszínek keresése</td><td>a keresett terület koordinátái, IP-cím</td></tr>
@@ -121,11 +121,11 @@ footer .top{display:inline-block;margin-top:10px;text-decoration:none}
 <p><strong>SOS.</strong> Az SOS funkció a telefonod SMS-küldőjével küld üzenetet az általad megadott kapcsolattartónak, a pillanatnyi helyzetedet mutató Google Térkép linkkel. Az üzenet a mobilszolgáltatódon keresztül megy, nem a mi szerverünkön.</p>
 <p><strong>Külső linkek.</strong> Ha megnyitod a Google Térképet vagy az időjárás-radart (Ventusky), azokra a szolgáltatók saját adatvédelmi szabályai érvényesek.</p>
 <p><strong>Hatóságok.</strong> Adatot hatóságnak csak jogszabályi kötelezettség alapján adunk ki.</p>
-<p><strong>Adattovábbítás az EU-n kívülre.</strong> Egyes szolgáltatók (például a Google és a Supabase) amerikai cégek. Az adattovábbítás az EU–USA adatvédelmi keretrendszer vagy az Európai Bizottság által jóváhagyott általános szerződési feltételek alapján történik.</p>
+<p><strong>Adattovábbítás az EU-n kívülre.</strong> A szerveroldali adataidat az EU-ban (Írországban) tároljuk. Egyes szolgáltatók (például a Google és a Supabase) ugyanakkor amerikai cégek, ezért nem zárható ki, hogy az adatokhoz az EU-n kívülről (például üzemeltetési vagy ügyfélszolgálati célból) hozzáférjenek. Az ilyen adattovábbítás az EU–USA adatvédelmi keretrendszer vagy az Európai Bizottság által jóváhagyott általános szerződési feltételek alapján történik.</p>
 </section>
 <section class="card" id="tarolas">
 <div class="card-head"><div class="icon" aria-hidden="true">🔒</div><div><div class="eyebrow">5. fejezet</div><h2>Tárolás, megőrzés és biztonság</h2></div></div>
-<p><strong>Hol tároljuk?</strong> A szerveroldali adatokat a Supabase felhőszolgáltatásában tároljuk.</p>
+<p><strong>Hol tároljuk?</strong> A szerveroldali adatokat (fiók, profil, túrák, küldetések, vásárlások, profilképek és küldetésfotók) a Supabase felhőszolgáltatásában tároljuk, az Európai Unióban: a szerverek Írországban (Dublin, AWS „eu-west-1” régió) találhatók.</p>
 <p><strong>Meddig?</strong> A fiók-, profil-, túra- és küldetésadatokat a fiókod törléséig őrizzük meg. A fiók törlésekor ezeket, a profilképet és a küldetésfotókat is véglegesen töröljük. A vásárlások adatait a számviteli jogszabályok szerinti ideig (Magyarországon 8 évig) őrizhetjük meg. A tesztelői jelentkezéskor megadott e-mail címet a teszt végéig, de legfeljebb a Google Playen való megjelenést követő 6 hónapig őrizzük, vagy amíg a törlését nem kéred. A telefonon tárolt gyorsítótárat és offline térképeket az Alkalmazás törlése vagy az adatainak törlése eltávolítja.</p>
 <p><strong>Fiók törlése.</strong> A fiókod és az adataid törlését az 1. pontban megadott e-mail címen kérheted. A kérést legkésőbb 30 napon belül teljesítjük.</p>
 <p><strong>Biztonság.</strong> Minden adatforgalom titkosított (HTTPS/TLS) kapcsolaton megy. Az adatbázisban sorszintű hozzáférés-szabályozás működik, így minden felhasználó csak a saját adataihoz fér hozzá. A küldetésfotók privát tárhelyen vannak. A vásárlások ellenőrzése a szerveren történik, a titkos kulcsok nem kerülnek az Alkalmazásba. Adatvédelmi incidens esetén a GDPR szerint járunk el, és ha az incidens magas kockázattal jár rád nézve, értesítünk.</p>
@@ -161,7 +161,7 @@ footer .top{display:inline-block;margin-top:10px;text-decoration:none}
 <p><strong>Panasz.</strong> Ha úgy érzed, hogy megsértettük a jogaidat, panaszt tehetsz a Nemzeti Adatvédelmi és Információszabadság Hatóságnál (NAIH, 1055 Budapest, Falk Miksa utca 9–11., <a href="https://www.naih.hu">www.naih.hu</a>, ugyfelszolgalat@naih.hu), vagy bírósághoz fordulhatsz.</p>
 <p><strong>Gyermekek.</strong> Az Alkalmazás regisztrációhoz kötött funkciói 16 éven aluliak számára csak a szülő vagy gondviselő hozzájárulásával használhatók. Ha tudomásunkra jut, hogy hozzájárulás nélkül gyűjtöttünk adatot gyermektől, töröljük.</p>
 <p><strong>Változások.</strong> Ha ez a tájékoztató lényegesen változik, az Alkalmazásban vagy e-mailben jelezzük. A mindenkori változat a <a href="https://trailquestapp.github.io/trailquest/adatvedelem/">https://trailquestapp.github.io/trailquest/adatvedelem/</a> címen érhető el.</p>
-<p><strong>Hatályos:</strong> 2026. november 26-tól.</p>
+<p><strong>Hatályos:</strong> 2026. december 2-től.</p>
 </section>
 </main>
 </div>
